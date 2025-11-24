@@ -1,1 +1,8 @@
 /obj
+*Calcuadora C#.csproj.user
+/Debug
+/Release
+*.suo
+*.user
+*.userosscache
+
